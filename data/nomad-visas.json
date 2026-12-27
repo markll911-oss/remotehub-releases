@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "note": "Every figure is copied from the page in 'source' as of 'checked'. The weekly refresh updates this file; edit here to correct an entry.",
  "countries": {
   "AE": {
@@ -10,7 +10,7 @@
    "authority": "Federal Authority for Identity, Citizenship, Customs and Ports Security (ICP)",
    "authorityAr": "الهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "fee": {
     "amount": 287,
@@ -26,7 +26,7 @@
    "authority": "National Directorate of Migration",
    "authorityAr": "المديرية الوطنية للهجرة",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 6
   },
   "BB": {
@@ -36,7 +36,7 @@
    "authority": "Barbados Welcome Stamp (Government of Barbados)",
    "authorityAr": "برنامج Welcome Stamp (حكومة باربادوس)",
    "renewable": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 50000,
@@ -47,24 +47,20 @@
     "amount": 2000,
     "currency": "USD"
    },
-   "feeNote": "Family: USD 3,000",
-   "feeNoteAr": "للعائلة: 3,000 دولار"
+   "feeNote": "Family: USD 3,000. The government approved the programme until 31 December 2026; confirm it is still open before paying",
+   "feeNoteAr": "للعائلة: 3,000 دولار. البرنامج معتمد حكوميًا حتى 31 ديسمبر 2026؛ تأكد من استمراره قبل الدفع"
   },
-  "BS": {
-   "visa": "BEATS – Extended Access Travel Stay",
-   "applyUrl": "https://portal.immigration.gov.bs/",
-   "source": "https://www.bahamasbeats.com/faq",
-   "authority": "Bahamas Department of Immigration",
-   "authorityAr": "دائرة الهجرة في الباهاماس",
+  "BG": {
+   "visa": "Residence permit for digital nomads",
+   "applyUrl": "https://mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+   "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235575",
+   "authority": "Bulgarian embassy or consulate (long-stay visa D), then the Migration Directorate",
+   "authorityAr": "سفارة أو قنصلية بلغاريا (تأشيرة D طويلة الإقامة)، ثم مديرية الهجرة",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
-   "fee": {
-    "amount": 1025,
-    "currency": "USD"
-   },
-   "feeNote": "USD 25 application plus USD 1,000 permit; each dependant USD 525",
-   "feeNoteAr": "25 دولار للطلب و1,000 دولار للتصريح؛ 525 دولار لكل مرافق"
+   "incomeNote": "Gross income in the previous calendar year of at least 50 times Bulgaria's monthly minimum wage",
+   "incomeNoteAr": "دخل إجمالي في السنة الميلادية السابقة لا يقل عن 50 ضعف الحد الأدنى الشهري للأجور في بلغاريا"
   },
   "CO": {
    "visa": "Visa V – Digital nomads",
@@ -73,7 +69,7 @@
    "authority": "Ministry of Foreign Affairs (Cancillería)",
    "authorityAr": "وزارة الخارجية الكولومبية",
    "renewable": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 24,
    "incomeNote": "3 times Colombia's monthly minimum wage, over the last 3 months",
    "incomeNoteAr": "3 أضعاف الحد الأدنى للأجور في كولومبيا، خلال آخر 3 أشهر"
@@ -85,7 +81,7 @@
    "authority": "General Directorate of Migration (DGME)",
    "authorityAr": "المديرية العامة للهجرة (DGME)",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 3000,
@@ -106,7 +102,7 @@
    "authority": "Civil Registry and Migration Department",
    "authorityAr": "دائرة السجل المدني والهجرة",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 3500,
@@ -127,7 +123,7 @@
    "authority": "Invest Dominica Authority",
    "authorityAr": "هيئة الاستثمار في دومينيكا",
    "renewable": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 18
   },
   "EE": {
@@ -137,7 +133,7 @@
    "authority": "Estonian embassy (online application)",
    "authorityAr": "سفارة إستونيا (طلب أونلاين)",
    "renewable": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 3960,
@@ -152,7 +148,7 @@
    "authority": "Spanish embassy or consulate",
    "authorityAr": "سفارة أو قنصلية إسبانيا",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "incomeNote": "200% of Spain's monthly minimum wage (SMI)",
    "incomeNoteAr": "200% من الحد الأدنى للأجور الشهري في إسبانيا",
    "fee": {
@@ -169,7 +165,7 @@
    "authority": "Greek embassy or consulate",
    "authorityAr": "سفارة أو قنصلية اليونان",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 3500,
@@ -180,11 +176,11 @@
   "HR": {
    "visa": "Temporary stay of digital nomads",
    "applyUrl": "https://digitalnomadscroatia.mup.hr/Pages/Zahtjev2",
-   "source": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
+   "source": "https://mup.gov.hr/aliens-281621/stay-and-work/286833",
    "authority": "Croatian Ministry of the Interior (online), police or consulate",
    "authorityAr": "وزارة الداخلية الكرواتية (أونلاين) أو الشرطة أو القنصلية",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 18,
    "minIncome": {
     "amount": 3622.5,
@@ -205,7 +201,7 @@
    "authority": "National Directorate-General for Aliens Policing (Enter Hungary)",
    "authorityAr": "المديرية العامة لشؤون الأجانب (Enter Hungary)",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 3000,
@@ -220,7 +216,7 @@
    "authority": "Directorate General of Immigration (e-Visa)",
    "authorityAr": "المديرية العامة للهجرة (تأشيرة إلكترونية)",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 60000,
@@ -239,7 +235,7 @@
    "authority": "Italian embassy or consulate",
    "authorityAr": "سفارة أو قنصلية إيطاليا",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 24789,
@@ -254,7 +250,7 @@
    "authority": "Department of Immigration (eFNS portal)",
    "authorityAr": "دائرة الهجرة (بوابة eFNS)",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 24,
    "fee": {
     "amount": 1200,
@@ -266,41 +262,20 @@
   "KR": {
    "visa": "Workation (digital nomad) visa F-1-D",
    "applyUrl": "https://overseas.mofa.go.kr/us-houston-en/brd/m_5573/view.do?seq=759909",
-   "source": "https://overseas.mofa.go.kr/us-houston-en/brd/m_5573/view.do?seq=759909",
+   "source": "https://www.moj.go.kr/bbs/moj/182/496858/download.do",
    "authority": "Korean embassy or consulate",
    "authorityAr": "سفارة أو قنصلية كوريا",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
-   "incomeNote": "Twice Korea's GNI per person for the last year (85 million won in 2023)",
-   "incomeNoteAr": "ضعف نصيب الفرد من الدخل القومي في كوريا للعام الماضي (85 مليون وون في 2023)",
+   "incomeNote": "KRW 104.83 million a year in the Seoul area (78.62 million for ages 18-34); elsewhere 78.62 million (52.41 million for ages 18-34). With family: 104.83 million in the Seoul area, 78.62 million elsewhere. Extendable yearly up to 3 years in total",
+   "incomeNoteAr": "104.83 مليون وون سنويًا في منطقة سيول (78.62 مليون للأعمار 18-34)؛ وخارجها 78.62 مليون (52.41 مليون للأعمار 18-34). مع العائلة: 104.83 مليون في منطقة سيول و78.62 مليون خارجها. تمدَّد سنويًا حتى 3 سنوات إجمالًا",
    "fee": {
     "amount": 45,
     "currency": "USD"
    },
-   "feeNote": "Fee for US citizens",
-   "feeNoteAr": "الرسوم للمواطنين الأمريكيين"
-  },
-  "KY": {
-   "visa": "Global Citizen Concierge Program",
-   "applyUrl": "https://www.visitcaymanislands.com/",
-   "source": "https://www.visitcaymanislands.com/en-gb/ourcayman/news/2020/october/cayman-islands-launches-global-citizen-concierge-p",
-   "authority": "Cayman Islands Department of Tourism",
-   "authorityAr": "دائرة السياحة في جزر كايمان",
-   "renewable": false,
-   "checked": "2026-12-20",
-   "stayMonths": 24,
-   "minIncome": {
-    "amount": 100000,
-    "currency": "USD",
-    "per": "year"
-   },
-   "fee": {
-    "amount": 1469,
-    "currency": "USD"
-   },
-   "feeNote": "A year, for up to 2 people; USD 500 per dependant",
-   "feeNoteAr": "سنويًا لشخصين كحد أقصى؛ 500 دولار لكل مرافق"
+   "feeNote": "Fee for US citizens (Korean consulate in Houston)",
+   "feeNoteAr": "الرسوم للمواطنين الأمريكيين (القنصلية الكورية في هيوستن)"
   },
   "LK": {
    "visa": "Digital Nomad Visa",
@@ -309,7 +284,7 @@
    "authority": "Department of Immigration and Emigration – Residence Visa Division",
    "authorityAr": "إدارة الهجرة والجوازات – قسم تأشيرات الإقامة",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 2000,
@@ -332,7 +307,7 @@
    "authority": "Residency Malta Agency",
    "authorityAr": "وكالة الإقامة في مالطا",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "minIncome": {
     "amount": 42000,
     "currency": "EUR",
@@ -346,7 +321,7 @@
    "authority": "Economic Development Board (EDB)",
    "authorityAr": "مجلس التنمية الاقتصادية (EDB)",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "minIncome": {
     "amount": 1500,
@@ -361,7 +336,7 @@
    "authority": "Mexican consulate",
    "authorityAr": "قنصلية المكسيك",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 48,
    "minIncome": {
     "amount": 4394.11,
@@ -373,13 +348,26 @@
   },
   "MY": {
    "visa": "DE Rantau Nomad Pass",
-   "applyUrl": "https://malaysiadigital.mdec.my/",
-   "source": "https://mdec.my/derantau/foreign",
+   "applyUrl": "https://mdec.my/derantau",
+   "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
    "authority": "Malaysia Digital Economy Corporation (MDEC)",
    "authorityAr": "مؤسسة الاقتصاد الرقمي الماليزية (MDEC)",
    "renewable": true,
-   "checked": "2026-12-20",
-   "stayMonths": 12
+   "checked": "2026-12-28",
+   "stayMonths": 12,
+   "minIncome": {
+    "amount": 36000,
+    "currency": "USD",
+    "per": "year"
+   },
+   "incomeNote": "Tech jobs; USD 60,000 a year for non-tech jobs. Up to three 12-month renewals, 48 months in total",
+   "incomeNoteAr": "للوظائف التقنية؛ 60,000 دولار سنويًا للوظائف غير التقنية. يمكن التجديد حتى 3 مرات (12 شهرًا لكل مرة) بإجمالي 48 شهرًا",
+   "fee": {
+    "amount": 1080,
+    "currency": "MYR"
+   },
+   "feeNote": "Processing fee including tax; plus RM 360 a year for the pass, RM 540 per dependant and a refundable bond",
+   "feeNoteAr": "رسوم المعالجة شاملة الضريبة؛ تضاف 360 رينغيت سنويًا للتصريح و540 رينغيت لكل مرافق وتأمين مسترد"
   },
   "PA": {
    "visa": "Short-stay visa for remote workers",
@@ -388,7 +376,7 @@
    "authority": "National Migration Service",
    "authorityAr": "الخدمة الوطنية للهجرة",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 9,
    "minIncome": {
     "amount": 36000,
@@ -409,7 +397,7 @@
    "authority": "Portuguese consulate (through VFS Global)",
    "authorityAr": "قنصلية البرتغال (عبر VFS Global)",
    "renewable": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "incomeNote": "4 times Portugal's monthly minimum wage, on average over the last 3 months",
    "incomeNoteAr": "4 أضعاف الحد الأدنى للأجور في البرتغال، كمتوسط آخر 3 أشهر"
   },
@@ -420,7 +408,7 @@
    "authority": "Slovenian embassy or consulate (or an administrative unit in Slovenia)",
    "authorityAr": "سفارة أو قنصلية سلوفينيا (أو وحدة إدارية داخل سلوفينيا)",
    "renewable": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 12,
    "incomeNote": "Monthly funds of at least twice Slovenia's average monthly net salary",
    "incomeNoteAr": "دخل شهري لا يقل عن ضعف متوسط صافي الراتب الشهري في سلوفينيا"
@@ -432,7 +420,7 @@
    "authority": "Turkish consulate (visa.gov.tr) after the Go Türkiye nomad certificate",
    "authorityAr": "القنصلية التركية (visa.gov.tr) بعد شهادة الرحالة من Go Türkiye",
    "renewable": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 3,
    "fee": {
     "amount": 185,
@@ -448,7 +436,7 @@
    "authority": "Bureau of Consular Affairs, Ministry of Foreign Affairs",
    "authorityAr": "مكتب الشؤون القنصلية، وزارة الخارجية",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 6,
    "minIncome": {
     "amount": 40000,
@@ -465,7 +453,7 @@
    "authority": "National Directorate of Migration",
    "authorityAr": "المديرية الوطنية للهجرة",
    "renewable": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "stayMonths": 6
   }
  }
